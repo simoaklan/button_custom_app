@@ -1,0 +1,333 @@
+[
+ {
+  "charts": [],
+  "content": "[{\"id\":\"Ol3GmGIUS6\",\"type\":\"spacer\",\"data\":{\"col\":5}},{\"id\":\"zkZG9Ym1rg\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h2\\\">إدارة الأصناف</span>\",\"col\":3}},{\"id\":\"kv2BR9GDWJ\",\"type\":\"spacer\",\"data\":{\"col\":4}},{\"id\":\"yPu_L5GN5v\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"UOM_section\",\"col\":4}},{\"id\":\"i2ilSWKuzO\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Item_section\",\"col\":4}},{\"id\":\"jWrR7PRc2i\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Item_Group\",\"col\":4}},{\"id\":\"WTQPLVJOFX\",\"type\":\"spacer\",\"data\":{\"col\":4}},{\"id\":\"AfpcIyYDPM\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Item_Variant\",\"col\":4}},{\"id\":\"9N2mjp_KE6\",\"type\":\"spacer\",\"data\":{\"col\":4}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "UOM_section",
+    "label": "UOM_section",
+    "parent": "إدارة الأصناف",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Item_section",
+    "label": "Item_section",
+    "parent": "إدارة الأصناف",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Item_Group",
+    "label": "Item_Group",
+    "parent": "إدارة الأصناف",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Item_Variant",
+    "label": "Item_Variant",
+    "parent": "إدارة الأصناف",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "إدارة الأصناف",
+  "links": [],
+  "modified": "2025-09-17 19:38:17.447133",
+  "module": null,
+  "name": "إدارة الأصناف",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 34.0,
+  "shortcuts": [],
+  "title": "إدارة الأصناف"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"J2L8vkiFKy\",\"type\":\"spacer\",\"data\":{\"col\":5}},{\"id\":\"OtyPlANvO4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">قسم الحسابات</span>\",\"col\":4}},{\"id\":\"CU9KJYxl04\",\"type\":\"spacer\",\"data\":{\"col\":3}},{\"id\":\"Oj8wK1_05V\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"BeVemsAiMW\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Journal_Entry\",\"col\":4}},{\"id\":\"pXmiAjcTjU\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Payment_Entry\",\"col\":4}},{\"id\":\"3SKK1coV4T\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Expense_Claim\",\"col\":4}},{\"id\":\"YfjhfGpnms\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Chart_of_Accounts\",\"col\":4}},{\"id\":\"xPAeItBiv4\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Accounts_Receivable\",\"col\":4}},{\"id\":\"7QsmCUgI1Z\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Accounts_Payable\",\"col\":4}},{\"id\":\"34buQlxBeV\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Accounts_General_Ledger\",\"col\":4}},{\"id\":\"o4Kpz8Mfzx\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Accounts_Dashboard\",\"col\":4}},{\"id\":\"UoENJKFbBN\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Accounts_Trial_Balance\",\"col\":4}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "Journal_Entry",
+    "label": "Journal_Entry",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Payment_Entry",
+    "label": "Payment_Entry",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Expense_Claim",
+    "label": "Expense_Claim",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Chart_of_Accounts",
+    "label": "Chart_of_Accounts",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Accounts_Receivable",
+    "label": "Accounts_Receivable",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Accounts_Payable",
+    "label": "Accounts_Payable",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Accounts_General_Ledger",
+    "label": "Accounts_General_Ledger",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Accounts_Dashboard",
+    "label": "Accounts_Dashboard",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Accounts_Trial_Balance",
+    "label": "Accounts_Trial_Balance",
+    "parent": "قسم الحسابات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "قسم الحسابات",
+  "links": [],
+  "modified": "2025-09-17 18:57:39.339467",
+  "module": null,
+  "name": "قسم الحسابات",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 33.0,
+  "shortcuts": [],
+  "title": "قسم الحسابات"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"37TCg6tQ2Z\",\"type\":\"spacer\",\"data\":{\"col\":4}},{\"id\":\"GdEb1dDERa\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h1\\\">قـسـم الـمـشـتـريــات</span>\",\"col\":4}},{\"id\":\"sq0q4YebQ7\",\"type\":\"spacer\",\"data\":{\"col\":3}},{\"id\":\"FXlWgA50xE\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"xaA5OT4nmh\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Supplier_P\",\"col\":4}},{\"id\":\"k7l7F45DwD\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Purchase_Invoice\",\"col\":4}},{\"id\":\"U5cROnPsm4\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Request_for_Quotation\",\"col\":4}},{\"id\":\"whZfLr6nix\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Supplier_Quotation\",\"col\":4}},{\"id\":\"V9N_rLNh4s\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"purchase_Order\",\"col\":4}},{\"id\":\"91SI36u_3Z\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Purchase_Analytics\",\"col\":4}},{\"id\":\"x52q84DA2e\",\"type\":\"spacer\",\"data\":{\"col\":4}},{\"id\":\"2oO36LSJgm\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Landed_Cost_Voucher\",\"col\":4}},{\"id\":\"Ck3nJaJJT_\",\"type\":\"spacer\",\"data\":{\"col\":4}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "Supplier_P",
+    "label": "Supplier_P",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Request_for_Quotation",
+    "label": "Request_for_Quotation",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Supplier_Quotation",
+    "label": "Supplier_Quotation",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Purchase_Analytics",
+    "label": "Purchase_Analytics",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Purchase_Invoice",
+    "label": "Purchase_Invoice",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "purchase_Order",
+    "label": "purchase_Order",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Landed_Cost_Voucher",
+    "label": "Landed_Cost_Voucher",
+    "parent": "قسم المشتريات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "قسم المشتريات",
+  "links": [],
+  "modified": "2025-09-17 19:34:15.876507",
+  "module": null,
+  "name": "قسم المشتريات",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 36.0,
+  "shortcuts": [],
+  "title": "قسم المشتريات"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"mAFh0Z-hJ9\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"BVxOiESKiO\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"sales_block\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "sales_block",
+    "label": "sales_block",
+    "parent": "قسم المبيعات",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "قسم المبيعات",
+  "links": [],
+  "modified": "2025-09-17 18:58:36.985291",
+  "module": null,
+  "name": "قسم المبيعات",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 35.0,
+  "shortcuts": [],
+  "title": "قسم المبيعات"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\":\"37TCg6tQ2Z\",\"type\":\"spacer\",\"data\":{\"col\":4}},{\"id\":\"GdEb1dDERa\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h1\\\">قـسـم الـمخازن</span>\",\"col\":4}},{\"id\":\"sq0q4YebQ7\",\"type\":\"spacer\",\"data\":{\"col\":3}},{\"id\":\"FXlWgA50xE\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"whZfLr6nix\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Warehouse_section\",\"col\":4}},{\"id\":\"U5cROnPsm4\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Stock_Entry\",\"col\":4}},{\"id\":\"k7l7F45DwD\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Stock_Reconciliation\",\"col\":4}},{\"id\":\"V9N_rLNh4s\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Purchase_Receipt\",\"col\":4}},{\"id\":\"xaA5OT4nmh\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Stock_Summary\",\"col\":4}},{\"id\":\"91SI36u_3Z\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Batch_Stock\",\"col\":4}},{\"id\":\"x52q84DA2e\",\"type\":\"spacer\",\"data\":{\"col\":4}},{\"id\":\"2oO36LSJgm\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Stock_Delivery_Note\",\"col\":4}},{\"id\":\"Ck3nJaJJT_\",\"type\":\"spacer\",\"data\":{\"col\":4}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "Stock_Summary",
+    "label": "Stock_Summary",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Batch_Stock",
+    "label": "Batch_Stock",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Stock_Reconciliation",
+    "label": "Stock_Reconciliation",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Stock_Delivery_Note",
+    "label": "Stock_Delivery_Note",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Stock_Entry",
+    "label": "Stock_Entry",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Warehouse_section",
+    "label": "Warehouse_section",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   },
+   {
+    "custom_block_name": "Purchase_Receipt",
+    "label": "Purchase_Receipt",
+    "parent": "قسم المخازن",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "",
+  "indicator_color": "",
+  "is_hidden": 0,
+  "label": "قسم المخازن",
+  "links": [],
+  "modified": "2025-09-17 20:41:37.102628",
+  "module": "",
+  "name": "قسم المخازن",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 36.1,
+  "shortcuts": [],
+  "title": "قسم المخازن"
+ }
+]
